@@ -1,0 +1,20 @@
+{
+  "name": "cloudflare-pages-file-upload",
+  "version": "1.0.0",
+  "description": "Upload files directly to Cloudflare Pages",
+  "scripts": {
+    "dev": "wrangler pages dev public",
+    "deploy": "wrangler pages deploy public",
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": [
+    "cloudflare",
+    "pages",
+    "upload",
+    "file-upload"
+  ],
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241011.0",
+    "wrangler": "^3.78.12"
+  }
+}

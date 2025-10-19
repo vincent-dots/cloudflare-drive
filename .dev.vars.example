@@ -1,0 +1,7 @@
+# 本地开发环境变量示例
+# 复制此文件为 .dev.vars 并填入真实值
+
+CLOUDFLARE_ACCOUNT_ID=your_account_id_here
+CLOUDFLARE_API_TOKEN=your_api_token_here
+CLOUDFLARE_PROJECT_NAME=your_project_name_here
+PAGES_URL=https://your-project.pages.dev
